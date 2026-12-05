@@ -8,8 +8,8 @@ The client interface lets the user toggle the led light and view a snapshot from
 > This application was developed as a school project for the course [1DV027](https://kursplan.lnu.se/kursplaner/kursplan-1DV027-1.000.pdf).
 
 ## Links
-- [Grafana snapshot, 2025-05-19, 00:00 - 23:59](https://grafana.mariamair.se/dashboard/snapshot/EGSRvBfjK06ElWEGCiPVOysH48fwfpVD)
-- [Client app](https://iot.mariamair.se)
+- [Grafana snapshot, 2025-05-19, 00:00 - 23:59](https://mariamair.se/grafana/dashboard/snapshot/EGSRvBfjK06ElWEGCiPVOysH48fwfpVD)
+- [Client app](https://mariamair.se/iot)
 
 ## Architecture and data flow
 Data moves in two directions:
