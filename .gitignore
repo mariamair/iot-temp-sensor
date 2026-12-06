@@ -11,6 +11,9 @@ password
 acl
 !acl.example
 
+# Shell scripts
+*.sh
+
 # Firmware
 *.bin
 /firmware.bin
